@@ -1,0 +1,75 @@
+/* Gradient Background */
+body {
+    background: linear-gradient(135deg, #E35192, #7D3A84, #04144C);
+    background-size: 400% 400%;
+    animation: gradientAnimation 10s ease infinite;
+    font-family: "Segoe UI", Tahoma, Geneva, Verdana, sans-serif;
+    color: #fff;
+    min-height: 100vh;
+}
+
+/* Animate the gradient */
+@keyframes gradientAnimation {
+    0% { background-position: 0% 50%; }
+    50% { background-position: 100% 50%; }
+    100% { background-position: 0% 50%; }
+}
+
+/* Header */
+h2 {
+    text-align: center;
+    margin-bottom: 20px;
+    color: #FFD700; /* bright yellow for contrast */
+}
+
+/* Table styling (tiles) */
+table {
+    background-color: rgba(255, 255, 255, 0.9);
+    border-radius: 12px;
+    overflow: hidden;
+    box-shadow: 0 4px 12px rgba(0,0,0,0.15);
+    transition: transform 0.3s ease, box-shadow 0.3s ease;
+}
+
+/* Table headers */
+th {
+    background-color: #E35192;
+    color: white;
+    text-align: center;
+    padding: 12px;
+}
+
+/* Table rows */
+td {
+    text-align: center;
+    color: #04144C;
+    padding: 12px;
+    transition: transform 0.2s ease, background-color 0.2s ease, box-shadow 0.2s ease;
+    cursor: pointer;
+}
+/* Search form */
+input.form-control {
+    border: 2px solid #7D3A84;
+    border-radius: 5px;
+}
+
+button.btn-primary {
+    background-color: #EDD017;
+    border-color: #EDD017;
+    color: #04144C;
+    font-weight: bold;
+    border-radius: 5px;
+}
+
+button.btn-primary:hover {
+    background-color: #D4BE12;
+    border-color: #D4BE12;
+}
+
+/* Table rows alternating */
+tbody tr:nth-child(even) {
+    background-color: rgba(240, 240, 240, 0.8);
+}
+tbody tr:nth-child(odd) {
+    background-color: rgba(255, 255, 255, 0.8);
+}
